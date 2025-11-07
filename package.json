@@ -1,0 +1,30 @@
+{
+    "name": "o876-banner",
+    "version": "1.0.0",
+    "description": "",
+    "main": "src/index.ts",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "tsx src/index.ts",
+        "build": "tsc"
+    },
+    "keywords": [],
+    "author": "Raphaël Marandet",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/jest": "^30.0.0",
+        "@types/node": "^24.10.0",
+        "@types/yargs": "^17.0.34",
+        "eslint": "^9.39.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.4",
+        "jest": "^30.2.0",
+        "prettier": "^3.6.2",
+        "tsx": "^4.20.6",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.46.3"
+    },
+    "dependencies": {
+        "yargs": "^18.0.0"
+    }
+}
